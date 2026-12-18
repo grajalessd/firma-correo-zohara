@@ -174,7 +174,7 @@
 </div>
 
 <script>
-const LIVE_LOGO = "https://grajalessd.github.io/firma-correo-zohara/firma-zoharav-sello.png";
+const LIVE_LOGO = "https://grajalessd.github.io/firma-correo-zohara/firma-zoharav-logo.png";
 const BASE = {
   areas: "Strategic Advisory · Global Business Solutions",
   cities: "Miami · San Juan · Dubai",
@@ -226,7 +226,7 @@ function signature(d){
 
   const line = (html, style) => html ? `<tr><td style="${td}${style}">${html}</td></tr>` : "";
 
-  const logo = d.logo.trim() ? `<td width="64" valign="top" bgcolor="${C.onyx}" style="width:64px;background-color:${C.onyx};padding:0;">${w ? `<a href="${esc(w.href)}" style="text-decoration:none;">` : ""}<img src="${esc(d.logo)}" width="64" height="82" alt="ZOHARAV Global Advisory" style="display:block;border:0;outline:none;width:64px;height:82px;">${w ? "</a>" : ""}</td><td width="18" style="width:18px;font-size:0;line-height:0;">&nbsp;</td>` : "";
+  const logo = d.logo.trim() ? `<td width="45" valign="top" style="width:45px;padding:0;">${w ? `<a href="${esc(w.href)}" style="text-decoration:none;">` : ""}<img src="${esc(d.logo)}" width="45" height="56" alt="ZOHARAV Global Advisory" style="display:block;border:0;outline:none;width:45px;height:56px;">${w ? "</a>" : ""}</td><td width="18" style="width:18px;font-size:0;line-height:0;">&nbsp;</td>` : "";
 
   return `<div style="max-width:560px;"><!--[if mso]><table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]--><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;width:100%;font-family:${SANS};">`
   + `<tr><td style="${td}"><table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tr>${logo}`
