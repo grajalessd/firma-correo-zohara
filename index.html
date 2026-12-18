@@ -90,7 +90,7 @@
         <legend>Persona</legend>
         <label>Plantilla
           <select id="preset">
-            <option value="dawil">Dawil de Jesus Gonzalez · CEO</option>
+            <option value="dawil">Dawil de Jesús Gonzalez · CEO</option>
             <option value="jeronimo">Jerónimo Grajales</option>
             <option value="nueva">Persona nueva (en blanco)</option>
           </select>
@@ -174,7 +174,7 @@
 </div>
 
 <script>
-const LIVE_LOGO = "https://www.zoharav.com/brand/mark.png";
+const LIVE_LOGO = "https://raw.githubusercontent.com/grajalessd/firma-correo-zohara/main/firma-zoharav-sello.png";
 const BASE = {
   areas: "Strategic Advisory · Global Business Solutions",
   cities: "Miami · San Juan · Dubai",
@@ -183,7 +183,7 @@ const BASE = {
   mission: true, legal: true, wa: false
 };
 const PRESETS = {
-  dawil: {...BASE, name:"Dawil de Jesus Gonzalez", title:"Chief Executive Officer", creds:"CBE · CMC · CEM · PMP · PEC", office:"(747) 474-5531", mobile:"(786) 737-0918", email:""},
+  dawil: {...BASE, name:"Dawil de Jesús Gonzalez", title:"Chief Executive Officer", creds:"CBE · CMC · CEM · PMP · PEC", office:"(747) 474-5531", mobile:"(786) 737-0918", email:""},
   jeronimo: {...BASE, name:"Jerónimo Grajales", title:"", creds:"", office:"", mobile:"", email:""},
   nueva: {...BASE, name:"", title:"", creds:"", office:"", mobile:"", email:""}
 };
@@ -226,7 +226,7 @@ function signature(d){
 
   const line = (html, style) => html ? `<tr><td style="${td}${style}">${html}</td></tr>` : "";
 
-  const logo = d.logo.trim() ? `<td width="64" valign="top" bgcolor="${C.onyx}" style="width:64px;background-color:${C.onyx};padding:13px 0;text-align:center;">${w ? `<a href="${esc(w.href)}" style="text-decoration:none;">` : ""}<img src="${esc(d.logo)}" width="45" height="56" alt="ZOHARAV Global Advisory" style="display:block;margin:0 auto;border:0;outline:none;width:45px;height:56px;">${w ? "</a>" : ""}</td><td width="18" style="width:18px;font-size:0;line-height:0;">&nbsp;</td>` : "";
+  const logo = d.logo.trim() ? `<td width="64" valign="top" bgcolor="${C.onyx}" style="width:64px;background-color:${C.onyx};padding:0;">${w ? `<a href="${esc(w.href)}" style="text-decoration:none;">` : ""}<img src="${esc(d.logo)}" width="64" height="82" alt="ZOHARAV Global Advisory" style="display:block;border:0;outline:none;width:64px;height:82px;">${w ? "</a>" : ""}</td><td width="18" style="width:18px;font-size:0;line-height:0;">&nbsp;</td>` : "";
 
   return `<div style="max-width:560px;"><!--[if mso]><table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]--><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;width:100%;font-family:${SANS};">`
   + `<tr><td style="${td}"><table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tr>${logo}`
